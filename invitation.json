@@ -1,0 +1,83 @@
+{
+  "version": 2,
+  "revision": "my9tct6i",
+  "form": {
+    "design": "petal",
+    "theme": "a",
+    "accent": "",
+    "useCurtain": true,
+    "groom": {
+      "name": "정희영",
+      "nameEn": "",
+      "father": "정해철",
+      "mother": "김미경",
+      "fatherDeceased": true,
+      "motherDeceased": false,
+      "family": "parents",
+      "host": "",
+      "child": "장남"
+    },
+    "bride": {
+      "name": "정윤정",
+      "nameEn": "",
+      "father": "정만식",
+      "mother": "문정자",
+      "fatherDeceased": false,
+      "motherDeceased": false,
+      "family": "parents",
+      "host": "",
+      "child": "장녀"
+    },
+    "deceasedMark": "hanja",
+    "date": "2027-04-11",
+    "time": "11:00",
+    "venue": "팔레드시즈웨딩홀",
+    "hall": "지하 1층",
+    "address": "부산 해운대구 해운대해변로298번길 24 팔레드시즈 지하1층",
+    "tel": "051-744-7722",
+    "mapKakao": "",
+    "mapNaver": "",
+    "greetingTitle": "초대합니다",
+    "greeting": "인생이라는 긴 여정을 함께 시작하려 합니다.\n\n서로의 동반자가 되어\n모든 계절을 함께 걷고자 합니다.\n\n따뜻한 축복과 격려로\n첫 출발을 함께해 주시면 감사하겠습니다.",
+    "storyTitle": "우리의 이야기",
+    "story": "",
+    "accounts": {
+      "groom": [
+        {
+          "role": "신랑",
+          "name": "정희영",
+          "bank": "신한",
+          "number": "110342556732"
+        },
+        {
+          "role": "어머니",
+          "name": "김미경",
+          "bank": "",
+          "number": ""
+        }
+      ],
+      "bride": [
+        {
+          "role": "신부",
+          "name": "정윤정",
+          "bank": "국민",
+          "number": "67210204236174"
+        },
+        {
+          "role": "아버지",
+          "name": "정만식",
+          "bank": "농협",
+          "number": "06012175587"
+        },
+        {
+          "role": "어머니",
+          "name": "문정자",
+          "bank": "농협",
+          "number": "61581056134724"
+        }
+      ]
+    },
+    "metaTitle": "",
+    "metaDesc": ""
+  }
+}
