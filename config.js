@@ -52,6 +52,12 @@ const CONFIG = {
         "name": "정희영",
         "bank": "신한",
         "number": "110342556732"
+      },
+      {
+        "role": "어머니",
+        "name": "김미경",
+        "bank": "부산",
+        "number": "137120121970"
       }
     ],
     "bride": [
@@ -80,32 +86,32 @@ const CONFIG = {
     "description": "2027년 4월 11일 일요일 오전 11시, 팔레드시즈웨딩홀"
   },
   "images": {
-    "hero": "images/hero/1.jpg?v=myd3c5ri",
-    "groom": "images/hero/1.jpg?v=myd3c5ri",
-    "bride": "images/hero/1.jpg?v=myd3c5ri",
-    "location": "images/location/1.jpg?v=myd3c5ri",
+    "hero": "images/hero/1.jpg?v=myd3f1c9",
+    "groom": "images/hero/1.jpg?v=myd3f1c9",
+    "bride": "images/hero/1.jpg?v=myd3f1c9",
+    "location": "images/location/1.jpg?v=myd3f1c9",
     "story": [],
     "gallery": [
-      "images/gallery/1.jpg?v=myd3c5ri",
-      "images/gallery/2.jpg?v=myd3c5ri",
-      "images/gallery/3.jpg?v=myd3c5ri",
-      "images/gallery/4.jpg?v=myd3c5ri",
-      "images/gallery/5.jpg?v=myd3c5ri",
-      "images/gallery/6.jpg?v=myd3c5ri",
-      "images/gallery/7.jpg?v=myd3c5ri",
-      "images/gallery/8.jpg?v=myd3c5ri",
-      "images/gallery/9.jpg?v=myd3c5ri",
-      "images/gallery/10.jpg?v=myd3c5ri",
-      "images/gallery/11.jpg?v=myd3c5ri",
-      "images/gallery/12.jpg?v=myd3c5ri",
-      "images/gallery/13.jpg?v=myd3c5ri",
-      "images/gallery/14.jpg?v=myd3c5ri",
-      "images/gallery/15.jpg?v=myd3c5ri",
-      "images/gallery/16.jpg?v=myd3c5ri",
-      "images/gallery/17.jpg?v=myd3c5ri",
-      "images/gallery/18.jpg?v=myd3c5ri",
-      "images/gallery/19.jpg?v=myd3c5ri",
-      "images/gallery/20.jpg?v=myd3c5ri"
+      "images/gallery/1.jpg?v=myd3f1c9",
+      "images/gallery/2.jpg?v=myd3f1c9",
+      "images/gallery/3.jpg?v=myd3f1c9",
+      "images/gallery/4.jpg?v=myd3f1c9",
+      "images/gallery/5.jpg?v=myd3f1c9",
+      "images/gallery/6.jpg?v=myd3f1c9",
+      "images/gallery/7.jpg?v=myd3f1c9",
+      "images/gallery/8.jpg?v=myd3f1c9",
+      "images/gallery/9.jpg?v=myd3f1c9",
+      "images/gallery/10.jpg?v=myd3f1c9",
+      "images/gallery/11.jpg?v=myd3f1c9",
+      "images/gallery/12.jpg?v=myd3f1c9",
+      "images/gallery/13.jpg?v=myd3f1c9",
+      "images/gallery/14.jpg?v=myd3f1c9",
+      "images/gallery/15.jpg?v=myd3f1c9",
+      "images/gallery/16.jpg?v=myd3f1c9",
+      "images/gallery/17.jpg?v=myd3f1c9",
+      "images/gallery/18.jpg?v=myd3f1c9",
+      "images/gallery/19.jpg?v=myd3f1c9",
+      "images/gallery/20.jpg?v=myd3f1c9"
     ]
   }
 };

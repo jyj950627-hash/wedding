@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "revision": "myd3c5ri",
+  "revision": "myd3f1c9",
   "form": {
     "design": "petal",
     "theme": "a",
@@ -52,8 +52,8 @@
         {
           "role": "어머니",
           "name": "김미경",
-          "bank": "",
-          "number": ""
+          "bank": "부산",
+          "number": "137120121970"
         }
       ],
       "bride": [
